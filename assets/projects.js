@@ -24,7 +24,6 @@ window.PROJECTS = [
     description: [
       "Visitors can look up any stock, ETF, or mutual fund, build a portfolio and backtest it on real historical prices, and plan ahead with calculators for mortgages, budgets, debt payoff, and retirement. A Monte Carlo simulator runs 1,000 possible futures to show the range of outcomes instead of a single guess."
     ],
-    note: "Built with AI coding tools; I made the product and architecture decisions and reviewed every change.",
     techDetails: [
       ["Frontend", "Next.js · React · TypeScript"],
       ["Backend", "Next.js API routes; server-side Yahoo Finance data layer"],
@@ -53,7 +52,6 @@ window.PROJECTS = [
       ["Loops vs. out-and-backs", "loops rate about 0.10 stars higher"],
       ["Fair park ranking", "Canyonlands #1 after adjustment (#6 raw)"]
     ],
-    note: "Multiple regression (ANCOVA) with a tested route × views interaction, estimated marginal means, Tukey comparisons and a full assumption audit.",
     tech: ["R", "tidyverse", "emmeans", "car", "Quarto"],
     links: [
       { label: "Read the analysis", url: "https://github.com/JasonMarks22/stats-projects/tree/main/alltrails-trail-ratings" },

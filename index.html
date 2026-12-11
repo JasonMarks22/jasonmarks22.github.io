@@ -443,7 +443,7 @@ $("yr").textContent = new Date().getFullYear();
     const shotHTML = shots.length ? `<div class="shots n${shots.length}">${shots.map((s, k) => `<div class="shot s${k + 1}"><div class="chrome"><i></i><i></i><i></i><span>${esc(s.label || "")}</span></div><img src="${esc(s.src)}" alt="${esc(s.alt || p.title)}" loading="lazy"></div>`).join("")}</div>` : "";
     const st = p.status || "";
     const links = (p.links || []).map((l, k) => `<a class="btn${k === 0 ? " hi" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("") + (p.caseStudy ? `<a class="btn" href="${esc(p.caseStudy)}">Read the case study →</a>` : "");
-    return `<div class="proj reveal${shots.length ? "" : " solo"}${i % 2 && shots.length ? " flip" : ""}">${shotHTML}
+    return `<div class="proj reveal${shots.length ? "" : " solo"}">${shotHTML}
       <div class="info">
         ${st || p.dates ? `<div class="live${st.toLowerCase() === "live" ? "" : " wip"}"><i></i>${esc([st, p.dates || ""].filter(Boolean).join(", "))}</div>` : ""}
         <h3>${esc(p.title)}</h3>
